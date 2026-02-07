@@ -1,0 +1,13 @@
+{
+  "name": "prompt-enhancer",
+  "version": "1.0.0",
+  "description": "Enhance AI prompts with Ctrl+Shift+P",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "set DEV=true && electron ."
+  },
+  "dependencies": {
+    "electron": "^27.0.0"
+  }
+}
